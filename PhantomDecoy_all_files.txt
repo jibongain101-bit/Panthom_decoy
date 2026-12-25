@@ -1,20 +1,3 @@
-# PhantomDecoy
-
-Xiaomi/Redmi (MIUI-style) battery lock camouflage screen — 100% অফলাইন, কোনো অডিও রেকর্ডিং নেই।
-
-## কীভাবে বিল্ড করবেন (GitHub Actions দিয়ে)
-1. এই পুরো ফোল্ডারের ভেতরের সব ফাইল একটা নতুন GitHub রিপোতে আপলোড করো (রুটে `settings.gradle.kts`, `build.gradle.kts`, `app/` ইত্যাদি থাকবে)।
-2. রিপোর **Actions** ট্যাবে যাও → "Build Debug APK" ওয়ার্কফ্লো রান করো (push করলে এমনিই চলবে, অথবা "Run workflow" বাটনে ম্যানুয়ালি চালাও)।
-3. বিল্ড শেষ হলে Artifacts অংশ থেকে `PhantomDecoy-debug-apk` ডাউনলোড করো — ওটার ভেতরে `app-debug.apk` থাকবে।
-
-## ব্যবহার
-- অ্যাপ খুলে ব্যাটারি পার্সেন্টেজ স্লাইডার দিয়ে যত % দেখাতে চাও সেট করো (0–100%)।
-- মাঝের গোল **ACTIVATE DECOY** বাটনে চাপ দিলে পুরো স্ক্রিন MIUI লক/ব্যাটারি স্ক্রিনের মতো হয়ে যাবে।
-- Quick Settings প্যানেল থেকেও "Decoy Mode" টাইল যোগ করে এক ট্যাপে চালু করা যাবে।
-- বের হতে: ভলিউম বাটনে (Up বা Down) দ্রুত দুইবার চাপো — সাথে সাথে আসল ফোনে ফিরে যাবে। (চাইলে PIN টাও অন রাখতে পারো, PIN ছাড়া বের হওয়া যাবে না)
-- ফলব্যাক: স্ক্রিনের উপরের-বাম কোণায় দ্রুত ৫ বার ট্যাপ করলেও বের হওয়া যাবে।
-
-
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
